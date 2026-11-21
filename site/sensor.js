@@ -1,5 +1,5 @@
-import { tr } from './i18n.js?v=issue-087-20261122';
-import { prepareSensorAudio, sensorPulse } from './audio.js?v=issue-087-20261122';
+import { tr } from './i18n.js?v=issue-099-20261122';
+import { prepareSensorAudio, sensorPulse } from './audio.js?v=issue-099-20261122';
 
 // Distances use scene coordinates so zoom alone cannot make a target closer.
 export function proximity(point, targets, found, width, height) {

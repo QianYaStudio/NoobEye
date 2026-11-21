@@ -1,6 +1,1530 @@
 {
-  "defaultIssue": "087",
+  "defaultIssue": "099",
   "issues": [
+    {
+      "id": "099",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 石头也想跳支舞",
+      "english": "DIDIDO · Even Stones Want to Dance",
+      "intro": "林间空地上，石头伙伴们摆动手脚，围在一起跳起轻快的舞。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/3c360fd0e0793e423a87500bd7f76b354eebd8de9991b6d10772223bbd8dd35a.webp",
+      "color": "./assets/optimized/d45f1f1907b267925298ea67bd6fc1ff8a7df91c26dbd6729662a9852789e57b.webp",
+      "cover": "./assets/optimized/aed99e8184fbf39898fa57e92588cbbff062702ed95c4a13a46f3795880eac7f.webp",
+      "coverWidth": 520,
+      "coverHeight": 736,
+      "targets": [
+        {
+          "id": "t02-salamander",
+          "label": "蝾螈",
+          "image": "./assets/optimized/c0b06c91cda264769f020591391d2af3ed4bf00cbaecc881028df2c1490376b7.png",
+          "bounds": [
+            397.80384757729337,
+            535.1886116991582,
+            452.6475800154489,
+            614
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t20-ginger",
+          "label": "生姜",
+          "image": "./assets/optimized/eea6322252a37e475f3a409a13715005cdf4feba4f30cc61562d1fc19f5abb4b.png",
+          "bounds": [
+            1105.716049382716,
+            1051.475606244997,
+            1193.7176634002553,
+            1124.6513796606778
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t18-fishing-float",
+          "label": "鱼漂",
+          "image": "./assets/optimized/82a75b4c96227df0278e5a1f3f7d5e12af41a54b5b8c2756bc88497082198e8e.png",
+          "bounds": [
+            48,
+            144,
+            87,
+            251
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t16-lobster-claw",
+          "label": "龙虾钳",
+          "image": "./assets/optimized/3e89c5ee18bdb98562399d3204facac88e21a7b315980ad15bcf6dbc93149cf0.png",
+          "bounds": [
+            878.4304241986255,
+            247,
+            936,
+            289
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t17-bell-pepper",
+          "label": "甜椒",
+          "image": "./assets/optimized/f49fb5e25e445183d18f6801c584930c1c750e840ef0e062e576ffe707705b20.png",
+          "bounds": [
+            67.75,
+            564.5520992432758,
+            96.23999999999998,
+            605.3853532431273
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t05-fleur-de-lis",
+          "label": "鸢尾纹章",
+          "image": "./assets/optimized/92c7b7d013f870f5780caa0c92fb60e77d5d46a24c3de8ed1b3456d7c9b095a6.png",
+          "bounds": [
+            538,
+            1041,
+            613.8994949366116,
+            1108
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t10-crowbar",
+          "label": "撬棍",
+          "image": "./assets/optimized/0903dec3bc8cbc595d39dbcf8f8bd8956c4259bdf1e7eca271122a307b837994.png",
+          "bounds": [
+            348,
+            1006,
+            433.94271909999156,
+            1075
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t07-calla-lily",
+          "label": "马蹄莲花苞",
+          "image": "./assets/optimized/ed318ddb9be53441cab98178477ad0c3e695152c80c4ced36c546f5c0449e585.png",
+          "bounds": [
+            754,
+            601.3275387501736,
+            810.2725424859373,
+            681
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t19-swim-fin",
+          "label": "潜水脚蹼",
+          "image": "./assets/optimized/bb17d162b472a507777a9a5cae77514a57ec19ea9f876ec067d662d5f9d91b4c.png",
+          "bounds": [
+            553.2565835097474,
+            281.2842033003269,
+            610,
+            372
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "098",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 地底星盐田",
+      "english": "DIDIDO · The Starlight Saltfields",
+      "intro": "地下晶洞里的盐田层层发亮，采盐人沿水渠收集星盐，把晶莹的收获装进小车。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/fe5b761ecb96db1cd04a87fe7fa2e15e9f52f9b7c38eb24366b0939aa4658514.webp",
+      "color": "./assets/optimized/e0221ad2ff3f0f00e65b7eeea66a694e637fe7b57c29238af2ac3bb7d52c7e81.webp",
+      "cover": "./assets/optimized/d768b954e82a2a9f00b0ce46d8e7add6f412b0ad9e6a020abbfa9edd5dbb66b4.webp",
+      "coverWidth": 520,
+      "coverHeight": 735,
+      "targets": [
+        {
+          "id": "t03-rolling-pin",
+          "label": "擀面杖",
+          "image": "./assets/optimized/7e140145bd1ba7a2a9627840a0aa08caf68ff7471db6fe9c50d8b65464a437a3.png",
+          "bounds": [
+            946,
+            688.296875,
+            1080.5,
+            735.803125
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t08-pancakes",
+          "label": "一叠松饼",
+          "image": "./assets/optimized/c582f30c0c9bc29a5d27658ef6fa93c763c3e8a7a286b15bf7e9074b81111773.png",
+          "bounds": [
+            299.83333333333337,
+            369.90000000000003,
+            441,
+            451.2
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t11-cicada",
+          "label": "蝉",
+          "image": "./assets/optimized/ea693ae61e3df68098e1cbf3dbe06a6ceeb4f2f99310119a8fd7eb80db40ea13.png",
+          "bounds": [
+            99,
+            254,
+            150,
+            359
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t12-mantis",
+          "label": "螳螂",
+          "image": "./assets/optimized/8e974e93978c15a44648703060fbda00dea1d6b51c2f42b53d80d3e767a49dc5.png",
+          "bounds": [
+            1155,
+            113.1,
+            1243,
+            201
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t16-stapler",
+          "label": "订书机",
+          "image": "./assets/optimized/48ce65cf0182f89d3c3dcfb4a9c468d5fd31c5654620d9fdd92297b9ce8ea0f4.png",
+          "bounds": [
+            143,
+            968.8333333333335,
+            287.57142857142856,
+            1043.2
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t18-xylophone",
+          "label": "木琴",
+          "image": "./assets/optimized/a779838dab3bab8bd6e76d459ac5c2b2eed21987cfffe43d1b420f9d092ba5f5.png",
+          "bounds": [
+            1078,
+            596,
+            1210,
+            631
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t20-elephant",
+          "label": "象头",
+          "image": "./assets/optimized/a8155807a0ba345814635fc252a766ac697765280cfb4f9862064f7516ee9114.png",
+          "bounds": [
+            209.80012334254496,
+            1057.6093949884184,
+            307.3544444444445,
+            1166.75
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t21-speech-bubble",
+          "label": "对话气泡",
+          "image": "./assets/optimized/639ed9d5ff6fca0c1e3c7e6f7a61f4d28ad3f2484ffb86bf92ffc2112226ea22.png",
+          "bounds": [
+            496.25,
+            998.2410714285714,
+            675.8515717743799,
+            1068
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t22-asparagus",
+          "label": "芦笋",
+          "image": "./assets/optimized/2a8decfa9deefe97045f0924b7484d3fe3ae3fa7d8b2ff1e361686cc9dfec268.png",
+          "bounds": [
+            212.25,
+            80.75,
+            269.75,
+            220.25038219428205
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "097",
+      "version": "release-v02",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 蝉蜕剧场",
+      "english": "DIDIDO · Cicada-Shell Theatre",
+      "intro": "巨大的蝉蜕成了林间剧场，帷幕在壳里拉开，小演员们登上舞台。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/5dceef9e2d9cf335fabac8507062ca2a25a09339532f4866c508c65ebfcc0edb.webp",
+      "color": "./assets/optimized/5f88f8c09d923c5cd0e18c133e056f4e0793159d54fba3e29def31b555c5091c.webp",
+      "cover": "./assets/optimized/92f74dbe0f3d2dd4eb29d83ff36f20803078bfbac0a7242dad493b3fee91ef59.webp",
+      "coverWidth": 520,
+      "coverHeight": 736,
+      "targets": [
+        {
+          "id": "t11-pterosaur",
+          "label": "飞翔的翼龙",
+          "image": "./assets/optimized/fb374a67a239c2eeef8021f605827a5e5d34ae9d9e50dc0c54ae20518554e5d2.png",
+          "bounds": [
+            677,
+            159,
+            923,
+            277
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t03-garlic",
+          "label": "蒜头",
+          "image": "./assets/optimized/c8359803f9a36bb7bb56ed04c1d2cc19df19b88c9c274bbb533944b646ab0f77.png",
+          "bounds": [
+            80.1678928656827,
+            663.725,
+            188.44126435854116,
+            794.6
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t15-thumbtack",
+          "label": "图钉",
+          "image": "./assets/optimized/6ca5db098091ad48eaa0eb5b3590d91c2ca086e4f3150709b37897f9c236709a.png",
+          "bounds": [
+            1127.3589743589744,
+            1154.0186442983452,
+            1178.923076923077,
+            1194
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t14-fern",
+          "label": "蕨叶",
+          "image": "./assets/optimized/ea6a622e866fbf307fd42d16277ee663dea6ba956fe3789f2c857cec24082896.png",
+          "bounds": [
+            749,
+            400,
+            810,
+            455
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t05-profile",
+          "label": "人脸侧影",
+          "image": "./assets/optimized/6a663d95d3fe70901e97467ea3218cda9e5edb06ed8b2bfad77fd99c0ab722d9.png",
+          "bounds": [
+            1085.1999999999998,
+            806.1818181818181,
+            1152.9353333333333,
+            865.25
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t12-honeycomb",
+          "label": "蜂巢",
+          "image": "./assets/optimized/4aab97231c967e417fc972225cd760d6addc17c44333bc9ffbc9fb1bdaeb64b0.png",
+          "bounds": [
+            936.5,
+            190.921,
+            991.5,
+            248.079
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-curved-horn",
+          "label": "弯角号",
+          "image": "./assets/optimized/9dde2a9564b7ae8b92b3fe680edc019db97f550fdad85b83131cdc5e06293d0e.png",
+          "bounds": [
+            272,
+            686.4215175692984,
+            501.05164911330223,
+            792.5217391304349
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t01-submarine",
+          "label": "潜水艇",
+          "image": "./assets/optimized/6883946aea1b8f41bbc71b79c39c2ebbe8de9b8064e5a7a6f14cfff671b90729.png",
+          "bounds": [
+            796.9138974692802,
+            266,
+            852,
+            401.51982372760494
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t07-trousers",
+          "label": "弯腿长裤",
+          "image": "./assets/optimized/47d752a29fa038bb78be9e36e96b0c291473ea5e18be713b43bac8e2ee7e6dbb.png",
+          "bounds": [
+            675.6899366447681,
+            1050.25,
+            736,
+            1136.2105263157896
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "096",
+      "version": "release-v02",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 云鲸的换季澡堂",
+      "english": "DIDIDO · The Cloudwhale Bathhouse",
+      "intro": "云鲸舒展身体泡进高高的澡池，陶偶们在石柱间忙着刷洗，蒸汽带走旧一季的云絮。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/96b9843be240f3658f828731ca749bcd804eb8f535a7be18ff7476e23576c7ec.webp",
+      "color": "./assets/optimized/e24f3378c6130b45f51650aba9e9b9fd8aaf92d97390b1c7777fefcf65c01764.webp",
+      "cover": "./assets/optimized/335fbcc5122c9e5e6ca963264ef629395f3132feae32e50018e8297b05c2ea5f.webp",
+      "coverWidth": 520,
+      "coverHeight": 736,
+      "targets": [
+        {
+          "id": "t02-bat",
+          "label": "蝙蝠",
+          "image": "./assets/optimized/619117a84a74169b63297f5e46f0b841b3e052ecc9b8eb358053387382b0f943.png",
+          "bounds": [
+            9.1809200727272,
+            691,
+            94,
+            779
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t07-oneeye-cup",
+          "label": "独眼茶杯",
+          "image": "./assets/optimized/ab1fa9fdf40ff6e589b9fe6825811e356bdcff34ea36fa90396827e920377793.png",
+          "bounds": [
+            297,
+            709.875,
+            410.7292912300822,
+            768.1278905896872
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t03-seahorse",
+          "label": "海马",
+          "image": "./assets/optimized/736c20b323280103c0069b145e56994b8f02759bf5d9207b7eb08eff807cf890.png",
+          "bounds": [
+            127.33333333333336,
+            58.666666666666664,
+            182.35583408658655,
+            128.6080810219517
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-mooncat",
+          "label": "云舟睡猫",
+          "image": "./assets/optimized/f45a90399975577ac6640084505ed56d0bf7a0bdd9d016de6bbf4a0d8366a8fc.png",
+          "bounds": [
+            491,
+            474,
+            587,
+            523.8856180831641
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t11-sailboat",
+          "label": "双帆船",
+          "image": "./assets/optimized/2376af918759addc1862c486a457746e133a2a588ca9c682f789cb8a4832cd4e.png",
+          "bounds": [
+            661,
+            232,
+            768,
+            309.12862673503696
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t12-hedgehog",
+          "label": "刺猬",
+          "image": "./assets/optimized/da6c476b7a8662eb8ad4cf33798da37f2a7910455eafe6779fe77c03ea6e4208.png",
+          "bounds": [
+            171.33333333333331,
+            1012,
+            306,
+            1050.6666666666667
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t08-nib",
+          "label": "钢笔尖",
+          "image": "./assets/optimized/5402805577d88f8642f7d5773f48e6c080f20335232e796a767146d7e5eb9955.png",
+          "bounds": [
+            1108,
+            907,
+            1134.8,
+            965
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t13-submarine",
+          "label": "弯烟囱汽船",
+          "image": "./assets/optimized/d21f484484ad40da5baf95c4caf0b5fc6c6ba8988c5bf63bab713c3d00bceed4.png",
+          "bounds": [
+            1017.875,
+            108.3181818181818,
+            1215,
+            240
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t14-croissant",
+          "label": "可颂",
+          "image": "./assets/optimized/2f732d33987f70e1348bfdf01166ab046fb2c2b2302b69070e8c81e474d50c1b.png",
+          "bounds": [
+            500,
+            710.7142857142857,
+            595.7647058823529,
+            796.5999999999999
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "095",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 月光水闸",
+      "english": "DIDIDO · The Moonlight Sluice",
+      "intro": "月光从圆顶水闸流进层层水渠，工作人员转动机关，陶偶沿着台阶忙着接取光流。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/c6ab21ed2f49ffd9aab4eccfa2666366dade6fa21fce04e1b38a1bdd4a27ffb1.webp",
+      "color": "./assets/optimized/f689d573d3253cf83d3004fafa3479cd8523071db579b72df801712528d83ad9.webp",
+      "cover": "./assets/optimized/9d7cd7b7eaca73ea3ee91e040e21952924481c6602a4d75468fd866cb54c2fea.webp",
+      "coverWidth": 520,
+      "coverHeight": 735,
+      "targets": [
+        {
+          "id": "t11-curled-squid",
+          "label": "卷着触腕的鱿鱼",
+          "image": "./assets/optimized/acdca7e27c27b7cab8d7af60efa762df26a42f4b0e91deabefde7a9897aada72.png",
+          "bounds": [
+            1023.1655987108397,
+            143.46506554038996,
+            1090.2671405527456,
+            192.25
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-axe",
+          "label": "斧头",
+          "image": "./assets/optimized/6544718cade46a3cc6e6b1cfa8d54fc82172659c5460650e57c84f673a23fe14.png",
+          "bounds": [
+            805.3602808630445,
+            512.5029973031267,
+            979.6989553687929,
+            609.25
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t09-coffee-bean",
+          "label": "咖啡豆",
+          "image": "./assets/optimized/6222df34d54194670651a49a60b6b4759a6e1d13599cdf482ef387e2d3baa3d3.png",
+          "bounds": [
+            246.09916554372788,
+            111.37276943499502,
+            284.5890341760225,
+            160.23654463784558
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t05-sleeping-rabbit",
+          "label": "蜷睡的小兔",
+          "image": "./assets/optimized/7f7ca068e88d57c828a9e8e73da9896447c1bd4cfecd14028d23c5fa9f5cc0fe.png",
+          "bounds": [
+            270.28473712319567,
+            623.8433844484848,
+            334.260129588726,
+            669.25
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t06-harmonica",
+          "label": "口琴",
+          "image": "./assets/optimized/3ef6e60df5ac65ab8540e7d318d589978e30e85d9f971300b669daea6a71fd42.png",
+          "bounds": [
+            643.25,
+            232,
+            705.25,
+            269.25
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t13-folded-saxophone",
+          "label": "萨克斯",
+          "image": "./assets/optimized/ae6ef43c697e1a2eaabe5e4f8d3d5650d627a530eb6a48552f75b453880c4b7d.png",
+          "bounds": [
+            222,
+            951.3917499276149,
+            342,
+            1121.3519999999999
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t02-dragon-wing",
+          "label": "龙翼",
+          "image": "./assets/optimized/b14c0ed7d5420d1745795d314c72b2912d2af8be22e0eb58a75e209bd9a54255.png",
+          "bounds": [
+            827.25,
+            1057.1600489983828,
+            929.75,
+            1191.25
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t10-two-headed-serpent",
+          "label": "双头波纹蛇",
+          "image": "./assets/optimized/ebd89bbd0759e32a2808b932be8371f16cfa67b5ac944399c90e91adc8ce5d1e.png",
+          "bounds": [
+            891,
+            850.5159791773709,
+            971.6875,
+            875
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t08-reclining-crescent",
+          "label": "躺着的月牙",
+          "image": "./assets/optimized/7a27c529b4a08bf9bb0b929e94343d43bb3a8dd7a6a1b17d9764c3701f8b3555.png",
+          "bounds": [
+            645.7393489169851,
+            865.25,
+            861.75,
+            929.6325973504826
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "094",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 雨云缝补所",
+      "english": "DIDIDO · The Raincloud Menders",
+      "intro": "雨云绷在巨大的绣架上，修补师牵线缝合裂口，陶偶把漏下的雨接进水盆。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/b72382150949dada3daa267bec16e9df23b8b4590af4a121491d05ab8a57a0ab.webp",
+      "color": "./assets/optimized/ba6d2eb66a881e9cc70798ccc42edef5791d2cad1c367a696fa368bf6fdf4807.webp",
+      "cover": "./assets/optimized/873ac8bccd625279dae1fb02917129327650dcef859051a1fb596ab98ff450c8.webp",
+      "coverWidth": 520,
+      "coverHeight": 368,
+      "targets": [
+        {
+          "id": "t01-paper-airplane",
+          "label": "纸飞机",
+          "image": "./assets/optimized/e1f6062f3efbf2644ebddf11b29b4cb5005110638f4f30b9b856b9c2f7f1795f.png",
+          "bounds": [
+            183,
+            409,
+            266,
+            518
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t02-kite-shield",
+          "label": "鸢形盾",
+          "image": "./assets/optimized/009cb1491bd6e243a15bef1cdaca832a09347c976e12a04dee47ff2cabf8f272.png",
+          "bounds": [
+            919.1553804282787,
+            748.0785056315974,
+            1043.6474069399453,
+            904.8487198219301
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t03-briar-pipe",
+          "label": "烟斗",
+          "image": "./assets/optimized/bb2cd8f57bd7cf2b2d258c7e532906458214cdc8e2c0b835bf71699bb133ca4b.png",
+          "bounds": [
+            1146,
+            434,
+            1236.5047288494804,
+            524.1366348236309
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-chess-bishop",
+          "label": "国际象棋·象",
+          "image": "./assets/optimized/85d1937607b18924695889b2967f2d5376b11b446e6b4c3b16278ba868b571e2.png",
+          "bounds": [
+            199,
+            1029,
+            244,
+            1134.3805052018179
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t05-manta-ray",
+          "label": "蝠鲼",
+          "image": "./assets/optimized/371c6a7f1a54ed5ace96c6d8d88e5f914887ddb93ae9e0672fed8c8ee28b6297.png",
+          "bounds": [
+            55,
+            1145.7268010911246,
+            145,
+            1245
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t06-teabag",
+          "label": "茶包",
+          "image": "./assets/optimized/cafc650d415a8e03e1400bf7ff67456d1a7eee325cc67a79b4e01e12c1f724a6.png",
+          "bounds": [
+            354,
+            396,
+            414,
+            530
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t07-film-roll",
+          "label": "胶卷",
+          "image": "./assets/optimized/6be0125af84d8e3d10bc3a90cadaf9e45191848fd92886411d0ba6b7df1cf0cc.png",
+          "bounds": [
+            328.060286910028,
+            891.25,
+            477,
+            1065
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t08-pretzel",
+          "label": "扭结饼",
+          "image": "./assets/optimized/4af13fab59b15aab9e8e4aaf4a0757e73ee092a302e0f9b5fc901926d8e5bd27.png",
+          "bounds": [
+            991.889262168848,
+            127.10247650359484,
+            1046.927024184024,
+            177.86993359304594
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t09-steamed-bun",
+          "label": "包子",
+          "image": "./assets/optimized/ebdb500f11546471fb3ec3d53bf0e996e10d1bf37699c718eff9ee9a6d790706.png",
+          "bounds": [
+            272.75,
+            790.110888888889,
+            339.25,
+            824.7838031893502
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "093",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 喷嚏开花了",
+      "english": "DIDIDO · A Sneeze in Bloom",
+      "intro": "花园里的小龙打了个喷嚏，花朵与叶片飞满半空，陶偶举起花盆接住它们。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/c83ad6381bb32d2935bca73e1c4308055655f585536b266b5890eda2f1cf2165.webp",
+      "color": "./assets/optimized/40afe1093d1d840d0256b4cb63d685f8942c4c66f6f613d791d99200f45fbced.webp",
+      "cover": "./assets/optimized/3c4dd36a13cb521ad73588168a3a1e7b1fc0842607a7f192b03629a9dcc46da4.webp",
+      "coverWidth": 520,
+      "coverHeight": 736,
+      "targets": [
+        {
+          "id": "t01-nightcap",
+          "label": "睡帽",
+          "image": "./assets/optimized/e37f0a7f6d005142090d43590ca31d4feb708f0e84b82d4bb7c94407563be34f.png",
+          "bounds": [
+            1104.027027027027,
+            455.25,
+            1186.25,
+            582.7877538267962
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t02-harp",
+          "label": "竖琴",
+          "image": "./assets/optimized/82f2d8b53448f915d558f2abf0991f88f44ae8d72e34ebbc0389586b54ade964.png",
+          "bounds": [
+            405,
+            57,
+            558,
+            166
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-pinecone",
+          "label": "松果",
+          "image": "./assets/optimized/f91c7ad8aadfe58cc32505471bfde9e159d60a5109ad6767a1756da26e2aee89.png",
+          "bounds": [
+            290.9,
+            876,
+            344.1310708471426,
+            949.231
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t05-seahorse",
+          "label": "海马",
+          "image": "./assets/optimized/14664af5cd6b4d572fc171dd7050235fb47eda11d7c479ad860152ea80bceca2.png",
+          "bounds": [
+            141,
+            436,
+            182,
+            525.6216701119973
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t07-hummingbird",
+          "label": "蜂鸟",
+          "image": "./assets/optimized/58cbd348f7fecb7f3e61fd01a464cc38eaf06c86a997ac61b019090da3313176.png",
+          "bounds": [
+            1019,
+            883,
+            1078,
+            967
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t08-sleeping-fox",
+          "label": "蜷睡的狐狸",
+          "image": "./assets/optimized/55899378b1b1712f23c62ec1e0c32c4aea26a69d7cdff9789f842039f12b7832.png",
+          "bounds": [
+            691,
+            1050,
+            793.5404914801882,
+            1099.6136783544357
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t10-slingshot",
+          "label": "弹弓",
+          "image": "./assets/optimized/42a528982cd676d4adfca7a86d8ebc79b480b977d2ac1784f0d457d5ffad1dcf.png",
+          "bounds": [
+            1115,
+            656.0999999999999,
+            1161,
+            729.7777777777778
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t12-birdcage",
+          "label": "鸟笼",
+          "image": "./assets/optimized/d6b2f6ad52ba91f95f2d72b2171df772ae7dce19f20cf4cbb722bc20b58ce64e.png",
+          "bounds": [
+            664,
+            220.5,
+            742,
+            336.5
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t13-parachute",
+          "label": "降落伞",
+          "image": "./assets/optimized/e095300b52fedc4481d67721dc39a74423ed50864fa8b544fa57640fffda32f2.png",
+          "bounds": [
+            828.98,
+            489.44761183024826,
+            892.0201516335117,
+            570.73
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "092",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "MILO · 让羊先过",
+      "english": "MILO · Sheep First!",
+      "intro": "米洛牵着驮兽停在石桥边，让羊群沿着山溪上的小桥先过。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/875c9693219e9019d92dd0881e92721a7e0062f628d1c68e1b3c29cf097c38ae.webp",
+      "color": "./assets/optimized/7d059307c6003f1121900ee52bfa02be5bbadff91eecbed0302a9e9995714745.webp",
+      "cover": "./assets/optimized/fec73a93fafbcc003c3615eb585e0ade3ee7d839dbcce05aef819454c3345c34.webp",
+      "coverWidth": 520,
+      "coverHeight": 735,
+      "targets": [
+        {
+          "id": "t14-ladle",
+          "label": "汤勺",
+          "image": "./assets/optimized/1a182bddacdc28e1702f68b6947f894fdd65c46c65af544567f13e745476dba9.png",
+          "bounds": [
+            993.7467276930048,
+            417.75,
+            1096.3570814481816,
+            533.75
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t03-butterfly",
+          "label": "蝴蝶",
+          "image": "./assets/optimized/eaae8e3e7e27328effb6bbfc7d3ed5ac0966924665ca39aeb73663ec565d8874.png",
+          "bounds": [
+            193,
+            258,
+            241,
+            306.60693127270156
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t10-turtle",
+          "label": "伸头的海龟",
+          "image": "./assets/optimized/7abe1468ef87d3df4b6024c635e7708d660138343549c63316c6088c477bc174.png",
+          "bounds": [
+            531,
+            712.75,
+            658,
+            824
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t02-flying-saucer",
+          "label": "飞碟",
+          "image": "./assets/optimized/f02cb9be752361716227b1fcc6d7ff99c1c7599cc461a83367f00bde1d8ee787.png",
+          "bounds": [
+            921.6547889487686,
+            1091.9098300562505,
+            1095,
+            1153.3923048454133
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t16-mallet",
+          "label": "木槌",
+          "image": "./assets/optimized/d2520ff31963dd95a8d0d8487dc8d15e8310f430b4719c3ee93d6ae2c29c9f0c.png",
+          "bounds": [
+            14.22908012900856,
+            451.2355195162579,
+            116.89521744046161,
+            531.3234161289736
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t08-goblet",
+          "label": "高脚杯",
+          "image": "./assets/optimized/2941d1ea5e65bdbfe65a4a8a52d672c232a31403560ffb1ed5b235e20b691cb6.png",
+          "bounds": [
+            465.75,
+            571.4963493064078,
+            525.9313577178011,
+            664.6589292909263
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t01-feather",
+          "label": "羽毛",
+          "image": "./assets/optimized/fd84e63b84b04b8171aef07dd17ee690d5688690fb80e13b4e01bb9453d90ed2.png",
+          "bounds": [
+            892.3273870249209,
+            132.25,
+            945.25,
+            204.8
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t11-mitten",
+          "label": "连指手套",
+          "image": "./assets/optimized/b5d267ec20e335730ed8fdc0051345ba72a434ba44f56a50513a6cdec409ae39.png",
+          "bounds": [
+            426.18143722028327,
+            275.3258989274786,
+            476.64904014280705,
+            329
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-horseshoe",
+          "label": "马蹄铁",
+          "image": "./assets/optimized/09714fc9a81dd000153f12e6a401532e230d1fc767ba7a61d05a7c925038aa52.png",
+          "bounds": [
+            126.0226869553737,
+            466.25,
+            198.04088888888887,
+            537.4129008874336
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "091",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 雷鸟筑巢",
+      "english": "DIDIDO · A Nest of Lightning",
+      "intro": "雷鸟把闪电衔回树上的大巢，雏鸟仰起头，等着这一束亮闪闪的筑巢材料。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/45a205935f05d7e4d466ddddb9d5f8406d031fbee9dceba2e888e68628c6e007.webp",
+      "color": "./assets/optimized/6cc53dc4e4155547117db10760cd13e16e017ae0a85bc3cf56e0641730f12172.webp",
+      "cover": "./assets/optimized/baa9bb9b8e5aad032e3bc68262738a2d60a5baec4fb1dd96006fabeec8710f7c.webp",
+      "coverWidth": 520,
+      "coverHeight": 368,
+      "targets": [
+        {
+          "id": "t01-eye",
+          "label": "眼睛",
+          "image": "./assets/optimized/9c89a1ecf89f927e7d0da3ffb0ca6d4572b42dfa7b7bd7355a291c940b20a9e7.png",
+          "bounds": [
+            426.3184307079839,
+            600.833,
+            470.9940942942443,
+            723.833
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t03-banana",
+          "label": "镰刀",
+          "image": "./assets/optimized/3c08ea36bd41f7fa0fa8d10f7a238cec11737711b5e065bf1e13592d8f729b91.png",
+          "bounds": [
+            180.5,
+            15.471574605558539,
+            258.5,
+            104.40038166236248
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-iron",
+          "label": "马镫",
+          "image": "./assets/optimized/7f2c41c9bd6e5de25197040abec73bf0d50703dd1908e814f76c3c8d837217ad.png",
+          "bounds": [
+            648.5,
+            1032.8456304993974,
+            775.167,
+            1144.833
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t05-glove",
+          "label": "手套",
+          "image": "./assets/optimized/f371c06c4360f3589af58bdefe33eeb9a7bad26bb2232516275442c440380ebb.png",
+          "bounds": [
+            368.76938595860133,
+            133.70633688577539,
+            471.0045648802663,
+            210.83047146021158
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t07-book",
+          "label": "书",
+          "image": "./assets/optimized/b4ec379ae87b239140e71e9075c8c42a75f77bc4bfe0d5a148cb47e6e3f4a901.png",
+          "bounds": [
+            391.98346724832976,
+            1041,
+            502.25,
+            1102.0013213085033
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t11-necktie",
+          "label": "领带",
+          "image": "./assets/optimized/51f33ba2c4a0da5008b0308277d63ba97ff9cbd3189426ae66559cdbefca1509.png",
+          "bounds": [
+            125.93780435626073,
+            419.56305837293394,
+            173.73418420563678,
+            517.5
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t12-whale-tail",
+          "label": "鲸尾",
+          "image": "./assets/optimized/b70dea98f80bdb1ca18d8d38e2208f551573c3856331cad9bd256b1e9730aa61.png",
+          "bounds": [
+            1043,
+            932.8716830522393,
+            1194,
+            1022
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t13-bowler",
+          "label": "圆顶帽",
+          "image": "./assets/optimized/e2550ef2af6c57510ea1b787870514e909a794a2fa2de5ae8629ded62f07420d.png",
+          "bounds": [
+            902,
+            671.7966022494365,
+            1040,
+            765.510400647123
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t15-cycle-helmet",
+          "label": "骑行头盔",
+          "image": "./assets/optimized/b2499c68b2f05bc1eb96d0e16a5cf5572d4b54611f94569b351a87d3ee89e115.png",
+          "bounds": [
+            482.9594816450957,
+            1155.8889015612492,
+            559.130064794363,
+            1206
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "090",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 给梦换一扇窗",
+      "english": "DIDIDO · A New Window for a Dream",
+      "intro": "熟睡的巨兽头顶浮着一串梦境窗户，修窗匠爬上梯子，替梦换上一片新的风景。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/d020512476d8bb79160be4801f786349a61e09defe52e93a296c0485cdd9a986.webp",
+      "color": "./assets/optimized/8a393f315282e1596e41af3729008f14b1f957dc8f9cfebc2c433a56c2004ce3.webp",
+      "cover": "./assets/optimized/2ed0ae7442f610c4f30062af37ed40efe3f94c4fbf8658c38d751b1db237480f.webp",
+      "coverWidth": 520,
+      "coverHeight": 368,
+      "targets": [
+        {
+          "id": "t05-scallop",
+          "label": "扇贝壳",
+          "image": "./assets/optimized/c011146932a59b9437930758586473a0e7744b5fa725248362008b65f5d601b5.png",
+          "bounds": [
+            242.75,
+            452.6052548339812,
+            320.92374029115246,
+            520.8241815132442
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t03-domino",
+          "label": "多米诺骨牌",
+          "image": "./assets/optimized/b6b1fe55e5c5a8975b49a5ad3a0248d77e3413bf2a16928ee079da8fbd2b395f.png",
+          "bounds": [
+            552,
+            69.33333333333334,
+            574,
+            115.66666666666669
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t10-crown",
+          "label": "皇冠",
+          "image": "./assets/optimized/3db3c792ee483165538bc1ec90c779bc87683b1901551112a7763d95d24d2fae.png",
+          "bounds": [
+            449,
+            165,
+            528,
+            228
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t01-pan-flute",
+          "label": "排箫",
+          "image": "./assets/optimized/95a9001c584ea682c10d5694c734accb0e708e429d12c3b0d0476e3035b6c496.png",
+          "bounds": [
+            980,
+            655.1886116991581,
+            1023,
+            700.8
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t12-ant",
+          "label": "蚂蚁",
+          "image": "./assets/optimized/6448f65eb0abe7c968dae9f07caf6eefda97c910789fb5bd6d16db78f1ce9724.png",
+          "bounds": [
+            199.8,
+            746.6666666666667,
+            222.9,
+            793
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t02-tadpole",
+          "label": "蝌蚪",
+          "image": "./assets/optimized/7cf3ee1fb46be386bae76ad40d3b5be378836f04af0eda55ca5965857b521ff6.png",
+          "bounds": [
+            863.4305255592951,
+            1170.1850313404598,
+            940,
+            1200.7420104113144
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t09-jellyfish",
+          "label": "水母",
+          "image": "./assets/optimized/e5016daf0cb77dbdfc57b988d220de432ea2e7a9c8644ee5e2d7c89d3bf8a4f5.png",
+          "bounds": [
+            984,
+            967.8909614758979,
+            1027,
+            1011
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t13-rocket",
+          "label": "火箭",
+          "image": "./assets/optimized/cda59d21f2c012c9f746c55047f3f251cbf1f4bd55f56e51a2d2983c728a8f7b.png",
+          "bounds": [
+            553,
+            1190,
+            597,
+            1241.5
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-dragonfly",
+          "label": "蜻蜓",
+          "image": "./assets/optimized/b471898c4c1752dc32c55f2568f93889f56c20fb0688425a4d32316dd3f7a4e3.png",
+          "bounds": [
+            1152,
+            157.8445824720007,
+            1205,
+            217
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "089",
+      "version": "release-v03",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 种子出发的夜晚",
+      "english": "DIDIDO · The Night Seeds Take Flight",
+      "intro": "夜色中的庭院里，种荚张开，带翅膀的种子绕过树根与石栏，飞向远方。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/85f65ee6b7d713a19f320b1a10426339632a6e435628948bcee157edd1e5078a.webp",
+      "color": "./assets/optimized/6f5ed5cd88d6fb81d2e9997761ca4e2db3ef02216d42bb7f608c4338c97d89a7.webp",
+      "cover": "./assets/optimized/90da19ce0167e8a2a0678977420c7064a108c18c344ab387a60982751b46c262.webp",
+      "coverWidth": 520,
+      "coverHeight": 735,
+      "targets": [
+        {
+          "id": "r3-t07-bowling-pin",
+          "label": "保龄球瓶",
+          "image": "./assets/optimized/c63e85c9f29336c3a30a57264c0e0c52073804be522a8e62e6f76ce54c5be9f3.png",
+          "bounds": [
+            774.8719443801815,
+            896.6666666666666,
+            817.4375,
+            996
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "r3-t11-ringed-planet",
+          "label": "带环行星",
+          "image": "./assets/optimized/82e1fecc36ed61e806f3d0ecc0618642b00909d6d6309a8e31e1ea52adce5f87.png",
+          "bounds": [
+            1133.999962342848,
+            463.56155258893364,
+            1174.0001378171492,
+            536.438575382373
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "r3-t06-spoon",
+          "label": "汤勺",
+          "image": "./assets/optimized/75168254404ff64aeb4035fd55aa4a016128617b8255c50d4cd4ce2b502849ea.png",
+          "bounds": [
+            484,
+            1089.5754531836403,
+            523.2033977505633,
+            1162
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "r3-t09-fan",
+          "label": "折扇",
+          "image": "./assets/optimized/ad215cdfe08c1958a3d6d879ad613b1c7a872b75209587ee54ac4d6efdf67a60.png",
+          "bounds": [
+            1035,
+            146.23076923076923,
+            1126.5,
+            220.8
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "r3-t01-magnifier",
+          "label": "放大镜",
+          "image": "./assets/optimized/5142ce01f3a5fc9b52423c6fc0fcd0ec49775921d3794cef1ed9324f8b7281be.png",
+          "bounds": [
+            240,
+            448.12783341896807,
+            293.2824889829754,
+            476.30852239851816
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "r3-t12-flame",
+          "label": "火苗",
+          "image": "./assets/optimized/1b6c8928d42b415b3dde39d85d372e6463b34c657a52a8899736dd7416c67dcb.png",
+          "bounds": [
+            742.7007795109889,
+            91,
+            798.3131232273826,
+            222
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "r3-t04-waffle",
+          "label": "华夫饼",
+          "image": "./assets/optimized/710366dcbaf77fb6c01fc706bd5b047a4183607d02c80ebfdbab919823ef88ad.png",
+          "bounds": [
+            236.83333333333331,
+            735,
+            294.28571428571433,
+            767
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "r3-t05-lightning",
+          "label": "闪电",
+          "image": "./assets/optimized/37b2d470d541fb4def005aea4ffa6e3ab3c12d73dd4d371af6a21f4adb290a61.png",
+          "bounds": [
+            1139,
+            1085,
+            1182,
+            1164
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "r3-t03-y",
+          "label": "字母 Y",
+          "image": "./assets/optimized/91e9962fd5f48994e7ab3ebe9356e40032b5d84a446a30662f98852e69bc4ff6.png",
+          "bounds": [
+            81,
+            254,
+            184,
+            411
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        }
+      ]
+    },
+    {
+      "id": "088",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 海从天上来",
+      "english": "DIDIDO · An Ocean Overhead",
+      "intro": "海水从天空弯成一道瀑布，旅人乘着小船来到悬空的门前。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/21c588efc49923c93705888ffc19cacb29e00976419a5a05ea2e83fed730bab0.webp",
+      "color": "./assets/optimized/0f4e30c9185b8bafdf15afeb50b78e49988206b79db572aa62e5d0080a9f5db6.webp",
+      "cover": "./assets/optimized/e09564e5614efb9915c33832c081b59a0b612107c8c1ab906ad60901a88438f4.webp",
+      "coverWidth": 520,
+      "coverHeight": 736,
+      "targets": [
+        {
+          "id": "t08-traveler-snail",
+          "label": "旅行蜗牛",
+          "image": "./assets/optimized/908ae65883c9817ab96699ba0808358760aeceee3736bf3879b3b875cef905fc.png",
+          "bounds": [
+            1030.8421415359942,
+            920.4694812666012,
+            1166.0843918243515,
+            982.7877538267962
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t07-dolphin",
+          "label": "跃起的海豚",
+          "image": "./assets/optimized/118f1578194ce289e332679b88fbc93c99950cf94623152b5b348c5177ade500.png",
+          "bounds": [
+            476,
+            516,
+            552.8113883008419,
+            582
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t05-lollipop",
+          "label": "棒棒糖",
+          "image": "./assets/optimized/fb7bcb1dc3a776ba9e0c954f642ed69f6c1ef06ce8dca3cb029590cf9893c7cc.png",
+          "bounds": [
+            112,
+            235.3208823723975,
+            201.6119689464757,
+            302.7777777777777
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t10-volcano",
+          "label": "喷发的火山",
+          "image": "./assets/optimized/ebc67c17bc374db7faf639b514ea6ecd15705b92754bb71599fa8a070dcb86e6.png",
+          "bounds": [
+            169,
+            902.4375,
+            279,
+            1068.8888888888891
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-paper-plane",
+          "label": "纸飞机",
+          "image": "./assets/optimized/1e3b5ee7bda429469e504a99a028d664eed70968b697d7bc4815da602c336cd6.png",
+          "bounds": [
+            850,
+            736,
+            1006,
+            821
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t09-flower-frog",
+          "label": "花肚蛙",
+          "image": "./assets/optimized/5f4e918b9f854af7f97dac1ea25cebf4943bf05eed73b4662710acf1a7a2d3cd.png",
+          "bounds": [
+            419.21395912061683,
+            688.6891649440014,
+            524.4607826045218,
+            779.9
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t01-comet",
+          "label": "流星",
+          "image": "./assets/optimized/9700744a6059f61f2491259a09e8ebec4b194ef8b0e65cd09af4b1e506f56727.png",
+          "bounds": [
+            936,
+            153.92871785520802,
+            1084.02,
+            226.098
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t11-leaf-dancer",
+          "label": "叶裙舞者",
+          "image": "./assets/optimized/b4a6ac165f178871984f1a46524ceee5b86154f7991a7109a72e49f98898d02c.png",
+          "bounds": [
+            663.9,
+            537.35,
+            716.6,
+            626.6
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t06-spectacles",
+          "label": "眼镜",
+          "image": "./assets/optimized/1196056fb910fe82bfca1c6c00c1cb922120bbc698126b73d56c7fae77376520.png",
+          "bounds": [
+            721,
+            948.7142857142856,
+            802.6666666666667,
+            972.6335345030996
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。"
+        }
+      ]
+    },
     {
       "id": "087",
       "version": "release-v01",
