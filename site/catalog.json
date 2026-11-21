@@ -1,6 +1,133 @@
 {
-  "defaultIssue": "086",
+  "defaultIssue": "087",
   "issues": [
+    {
+      "id": "087",
+      "version": "release-v01",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 把山折进行李",
+      "english": "DIDIDO · A Mountain to Go",
+      "intro": "旅人把整座山折成手风琴的形状，陶偶在行李箱旁帮忙收好山间的溪流与小路。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/7c715196ccaf3067072a81c84d478754acc7f71d2217d6c4cd4749a74d4e21b2.webp",
+      "color": "./assets/optimized/40eb669f74ed3a87621bf8c4f6e55d653f7b27e16ecb86bcc1bac35a0fc9e720.webp",
+      "cover": "./assets/optimized/7b30eab4682ec6f76639935e315f3cc07c259d2d019249f50c61b90b79e65e48.webp",
+      "coverWidth": 520,
+      "coverHeight": 368,
+      "targets": [
+        {
+          "id": "t08-eyedropper",
+          "label": "滴管",
+          "image": "./assets/optimized/e29d285a911bafa0f9d9c18e52c279395607ea5e3b8d7c69ea2ef57faac9056b.png",
+          "bounds": [
+            1043.25,
+            882.1,
+            1074.0487048858731,
+            951.4740729260873
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t02-abacus",
+          "label": "算盘",
+          "image": "./assets/optimized/42e151bd485bd861471f97c4658eb4227172e29921e86daa6a4b807057aec9a9.png",
+          "bounds": [
+            641,
+            552,
+            741,
+            602.6789322006719
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t09-wizard-profile",
+          "label": "尖帽老巫师",
+          "image": "./assets/optimized/536407d990dfd6c4db082f69a576198cb632d3d2997bef08c4f2d23d7cbd3d96.png",
+          "bounds": [
+            317.1,
+            20.9,
+            361.8,
+            127.1
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t07-chef-hat",
+          "label": "厨师帽",
+          "image": "./assets/optimized/41bd01734f00bbe8b4c2325a01a91cd4ed296cf74288e4f2cf361c3a023d6e23.png",
+          "bounds": [
+            711.5091111111112,
+            311.49206190761186,
+            816.3771111111112,
+            414.6
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t05-pretzel",
+          "label": "椒盐卷饼",
+          "image": "./assets/optimized/f92028ea307ae2d1683ec5891df74c8a76fbdb634cb71f0cb9bbf3062ca04e40.png",
+          "bounds": [
+            87.946,
+            486.4983733485932,
+            126.8009703202658,
+            527.8512725534939
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t03-trident",
+          "label": "三叉戟",
+          "image": "./assets/optimized/b193ccee2a7b541b108e2da98836c6b539fbf842eea9517da9791361c9fe0197.png",
+          "bounds": [
+            25.9,
+            880.2,
+            71.63290402998526,
+            958.1893617021277
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t01-hammerhead-shark",
+          "label": "锤头鲨",
+          "image": "./assets/optimized/e223a8d795324897b825d3d7585ef76c306ce1ab8215697da255e65db1a2a637.png",
+          "bounds": [
+            354.1701149425287,
+            427.8,
+            409.8795918367347,
+            554.5
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t04-pinwheel",
+          "label": "纸风车",
+          "image": "./assets/optimized/86af0e216b2c7b3a4429ded6597c72cfcce49493fec090e17d93c651397ffa4b.png",
+          "bounds": [
+            940,
+            1057,
+            1007,
+            1136.551724137931
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。"
+        },
+        {
+          "id": "t06-sewing-needle",
+          "label": "缝衣针",
+          "image": "./assets/optimized/5b44c153a0438c626524d139834e8dd9d5067a773fdd096e13d82b80f6e28cc4.png",
+          "bounds": [
+            118.3,
+            666.4148148148147,
+            158.69471145119238,
+            782.1
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。"
+        }
+      ]
+    },
     {
       "id": "086",
       "version": "release-v01",
