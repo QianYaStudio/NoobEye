@@ -3,8 +3,15 @@ import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import {readFileSync} from 'node:fs';
 import worker from '../backend/worker.js';
+import {issueValid} from '../backend/issue-identity.js';
 import {SessionClock,formatTime} from '../site/session.js';
 const origin='https://qianyastudio.github.io';
+test('ordinary issue range ends at the latest release',()=>{
+ const catalog=JSON.parse(readFileSync(new URL('../site/catalog.json',import.meta.url),'utf8'));
+ const latest=Math.max(...catalog.issues.filter(i=>/^\d{3}$/.test(i.id)).map(i=>Number(i.id)));
+ for(const id of ['001',String(latest).padStart(3,'0')])assert.equal(issueValid(id),true,id);
+ for(const id of ['000',String(latest+1).padStart(3,'0'),'1','1000'])assert.equal(issueValid(id),false,id);
+});
 function fixture(){const sqlite=new DatabaseSync(':memory:');sqlite.exec(readFileSync(new URL('../backend/schema.sql',import.meta.url),'utf8'));const DB={prepare(sql){return {bind(...args){return {async first(){return sqlite.prepare(sql).get(...args)||null;},async run(){return sqlite.prepare(sql).run(...args);}};},async first(){return sqlite.prepare(sql).get()||null;}};}};return{sqlite,env:{DB,ALLOWED_ORIGINS:origin}};}
 async function call(env,path,body){const r=await worker.fetch(new Request('https://stats.example'+path,{method:body?'POST':'GET',headers:{Origin:origin,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined}),env);return{status:r.status,body:await r.json()};}
 test('timer pauses without counting hidden time and restores elapsed time',()=>{let now=0;const c=new SessionClock(()=>now);now=5000;c.tick();assert.equal(c.elapsedMs,0);c.setActive(true);now=7500;c.setActive(false);now=20000;c.tick();assert.equal(c.elapsedMs,2500);c.setActive(true);now=23500;c.finish();now=29000;assert.equal(c.tick(),6000);const saved=c.snapshot();const restored=new SessionClock(()=>now);restored.load(saved);restored.setActive(true);now+=10000;assert.equal(restored.tick(),6000);assert.equal(formatTime(65000),'01:05');});

@@ -1,6 +1,215 @@
 {
-  "defaultIssue": "099",
+  "defaultIssue": "100",
   "issues": [
+    {
+      "id": "100",
+      "version": "release-v05",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 果核里的午后",
+      "english": "DIDIDO · An Afternoon Inside a Seed",
+      "intro": "枝头的果核像一间小屋。小精灵在里面读书，飞蛾蜷在下层休息。沿着枝叶与果壳，找出九件藏品。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/3a60486730a3eebf6981b7ec0248fd0ca0961992b2f36f9be011bebfaa5aea87.webp",
+      "color": "./assets/optimized/3bd26a015ff8727af3235bb19d9ac0f509f353ba4ae7fd221659742ff05875a5.webp",
+      "cover": "./assets/optimized/726022474047d0be95b9d759df46650035d95547dd784c0144b3ecab505a2ac7.webp",
+      "coverWidth": 520,
+      "coverHeight": 736,
+      "targets": [
+        {
+          "id": "t04-snuffer",
+          "label": "灭烛罩",
+          "image": "./assets/optimized/4039b6769a69b743714ddcc559a9f1800a3c319920f5dbf4b49841fa80748ba1.png",
+          "bounds": [
+            617.8399999999999,
+            295.2173913043478,
+            714,
+            476.2924620292847
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Candle snuffer"
+            },
+            "ja": {
+              "label": "ろうそく消し"
+            }
+          }
+        },
+        {
+          "id": "t07-mahua",
+          "label": "麻花",
+          "image": "./assets/optimized/af31b66744700ab3e5230a7e86320559652d622c27c3d789944d06a746bb2db1.png",
+          "bounds": [
+            798,
+            959.2111999847405,
+            1040.0917912777238,
+            1062.2742965919815
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Fried dough twist"
+            },
+            "ja": {
+              "label": "麻花（マーホワ）"
+            }
+          }
+        },
+        {
+          "id": "t08-pipe",
+          "label": "烟斗",
+          "image": "./assets/optimized/c2753c83930ac7a174580a3cca76ddb0c588c9b7ee7673b051e89f0d58fbeaca.png",
+          "bounds": [
+            444.55555555555554,
+            978,
+            596.1981911193526,
+            1094.8241815132442
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Smoking pipe"
+            },
+            "ja": {
+              "label": "パイプ"
+            }
+          }
+        },
+        {
+          "id": "t14-jack",
+          "label": "六角抓子",
+          "image": "./assets/optimized/a5035a52ff2088530d80d6d88b06ef813bd11a727499fcb22d47d13777d63890.png",
+          "bounds": [
+            1044.8177457294423,
+            290.69822707827535,
+            1123.424714199955,
+            373.5388073616197
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Jacks piece"
+            },
+            "ja": {
+              "label": "ジャックスの駒"
+            }
+          }
+        },
+        {
+          "id": "t15-reamer",
+          "label": "柑橘榨汁锥",
+          "image": "./assets/optimized/2781c582c619dbc986605b50d757356967a124cb9e30f947ee257052d84c1434.png",
+          "bounds": [
+            919.4285714285714,
+            107,
+            992.6082500723851,
+            225
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Citrus reamer"
+            },
+            "ja": {
+              "label": "柑橘搾り器"
+            }
+          }
+        },
+        {
+          "id": "t16-bass-clef",
+          "label": "低音谱号",
+          "image": "./assets/optimized/02a644ea69659788f760fc40e6cd25c1f5b3031cb5e319688a8aa77181a78523.png",
+          "bounds": [
+            640,
+            540.5,
+            712.9226268033929,
+            615
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Bass clef"
+            },
+            "ja": {
+              "label": "ヘ音記号"
+            }
+          }
+        },
+        {
+          "id": "t20-wishbone",
+          "label": "许愿骨",
+          "image": "./assets/optimized/b92de59859e6c7daf67f48e167e7e442eabc7a955f2c3a724828137fa1f48507.png",
+          "bounds": [
+            431.2,
+            444.8000000000001,
+            477.33333333333337,
+            510.25
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Wishbone"
+            },
+            "ja": {
+              "label": "ウィッシュボーン"
+            }
+          }
+        },
+        {
+          "id": "t21-razor",
+          "label": "剃须刀",
+          "image": "./assets/optimized/9b2d9171976503969e792fadc322ef7856084a6ccd8ac4278c0995cecc4891a8.png",
+          "bounds": [
+            460.71428571428567,
+            542.5,
+            516.5,
+            597.5
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Safety razor"
+            },
+            "ja": {
+              "label": "安全カミソリ"
+            }
+          }
+        },
+        {
+          "id": "t23-flyswatter",
+          "label": "苍蝇拍",
+          "image": "./assets/optimized/78749e52a2ed4bc60d23f02174a23deb4ef589376bb0db5f27959d1c54d7c635.png",
+          "bounds": [
+            9.584859282724095,
+            131.29310344827584,
+            242.25,
+            565.75
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Fly swatter"
+            },
+            "ja": {
+              "label": "ハエたたき"
+            }
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "DIDIDO · An Afternoon Inside a Seed",
+          "intro": "Inside a seed hanging from a branch, a fairy reads while a moth rests below. Find nine hidden shapes among the leaves and shell."
+        },
+        "ja": {
+          "title": "DIDIDO・種の中の午後",
+          "intro": "枝にぶら下がる種の中で、小さな妖精が本を読み、下の部屋では蛾が休んでいます。葉や殻の間に隠れた九つの形を探しましょう。"
+        }
+      }
+    },
     {
       "id": "099",
       "version": "release-v01",
