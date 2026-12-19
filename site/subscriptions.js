@@ -1,4 +1,4 @@
-import {language,tr} from './i18n.js?v=issue-100-20261212';
+import {language,tr} from './i18n.js?v=issue-101-20261219';
 import {readSettings} from './settings.js';
 export function setupSubscriptions(){
  const section=document.createElement('section');section.id='subscribe';section.className='newsletter';

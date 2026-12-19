@@ -1,6 +1,215 @@
 {
-  "defaultIssue": "100",
+  "defaultIssue": "101",
   "issues": [
+    {
+      "id": "101",
+      "version": "release-v02",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 石毯铺路日",
+      "english": "DIDIDO · Unrolling a Road",
+      "intro": "雨刚停，两位石匠和小陶偶把石路像地毯一样铺开。石毯的另一头，已经伸到了拱门下。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/bf4542b36025248d21f8f7dbc3baf20e1668b30bc374d6516b217e6acefe7c66.webp",
+      "color": "./assets/optimized/e0236d11536b992d50755d434f268407c8b4442f1fbcff77d261fc61ea4f1baa.webp",
+      "cover": "./assets/optimized/992ddfa9e482bfa709077dd318367fe2bd507d22329aa8a3b676e9f34956cd82.webp",
+      "coverWidth": 520,
+      "coverHeight": 735,
+      "targets": [
+        {
+          "id": "t01-domino",
+          "label": "多米诺骨牌",
+          "image": "./assets/optimized/b111ab047ecb2d80620516f84f4e25c51f5b0093f4f37e0ce8411a74a13a7ae4.png",
+          "bounds": [
+            458.5117777777778,
+            38.75,
+            484.25,
+            86.25
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Domino"
+            },
+            "ja": {
+              "label": "ドミノ牌"
+            }
+          }
+        },
+        {
+          "id": "t02-necktie",
+          "label": "领带",
+          "image": "./assets/optimized/2d26d8fc2d064b6a8ae0c0dec017c5ddd7b43bbfcfaddceb14eddd8959dc4cb4.png",
+          "bounds": [
+            58,
+            316.6728365384615,
+            94.75,
+            478
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Necktie"
+            },
+            "ja": {
+              "label": "ネクタイ"
+            }
+          }
+        },
+        {
+          "id": "t03-torch",
+          "label": "燃烧的火把",
+          "image": "./assets/optimized/691a70fe2014faa71bf9ef576ca9bbdea00c8d0fd88b09b7e4cee7dbada26833.png",
+          "bounds": [
+            511,
+            1003,
+            565,
+            1096
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Flaming torch"
+            },
+            "ja": {
+              "label": "燃えるたいまつ"
+            }
+          }
+        },
+        {
+          "id": "t04-jigsaw",
+          "label": "拼图块",
+          "image": "./assets/optimized/cad8547839962d57b7d8f31d2c99e17a3f8ff60359751a175492930333e5e891.png",
+          "bounds": [
+            880.25,
+            452.14367610450495,
+            952.75,
+            492.75
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Puzzle piece"
+            },
+            "ja": {
+              "label": "パズルのピース"
+            }
+          }
+        },
+        {
+          "id": "t05-cheese-wedge",
+          "label": "一角奶酪",
+          "image": "./assets/optimized/1772eb54009d1dbe1775fe3209d34d5824728f220111e7646b725633d6fcc650.png",
+          "bounds": [
+            956.25,
+            1009.2315359870638,
+            1057.9940000000001,
+            1083.25
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Cheese wedge"
+            },
+            "ja": {
+              "label": "三角チーズ"
+            }
+          }
+        },
+        {
+          "id": "t06-hand-mirror",
+          "label": "手镜",
+          "image": "./assets/optimized/bea10d030cbf43d6a038469e520927767053631947836590b893f6b5af586272.png",
+          "bounds": [
+            475.53683362422726,
+            138.25,
+            512.7668648641884,
+            245.75
+          ],
+          "clue": "把目光移到画面上方，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Hand mirror"
+            },
+            "ja": {
+              "label": "手鏡"
+            }
+          }
+        },
+        {
+          "id": "t07-chess-pawn",
+          "label": "国际象棋兵",
+          "image": "./assets/optimized/d8412e128ce086bc942801d7a8fae22b1ab5d2ea8613352d45f3b714de18f708.png",
+          "bounds": [
+            247.25,
+            913.1944174793285,
+            288.46315789473687,
+            979.993784198636
+          ],
+          "clue": "把目光移到画面下方偏左，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Chess pawn"
+            },
+            "ja": {
+              "label": "チェスのポーン"
+            }
+          }
+        },
+        {
+          "id": "t08-wind-chime",
+          "label": "管式风铃",
+          "image": "./assets/optimized/3a9846e20d6c090b98e33730f86c20cf1428ecf8a778d1915af6407f963ef87c.png",
+          "bounds": [
+            546.6,
+            1118.2827586206897,
+            602.5,
+            1188.805918273307
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Wind chimes"
+            },
+            "ja": {
+              "label": "ウィンドチャイム"
+            }
+          }
+        },
+        {
+          "id": "t09-horseshoe-magnet",
+          "label": "U形磁铁",
+          "image": "./assets/optimized/68e3e0df8691dbb39d87ce46ee43f55e9aaca0c3931dc55fab2a520dc72c2379.png",
+          "bounds": [
+            937.75,
+            61.23924050632911,
+            1184.75,
+            277.75
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Horseshoe magnet"
+            },
+            "ja": {
+              "label": "U字磁石"
+            }
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "DIDIDO · Unrolling a Road",
+          "intro": "The rain has stopped. Two stonemasons and a little clay helper unroll a stone road like a carpet, all the way up to the arch."
+        },
+        "ja": {
+          "title": "DIDIDO · 石のじゅうたんで道づくり",
+          "intro": "雨が上がり、二人の石工と小さな土人形が、石畳をじゅうたんのように広げています。先のほうはもうアーチの下まで届きました。"
+        }
+      }
+    },
     {
       "id": "100",
       "version": "release-v05",
