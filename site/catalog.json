@@ -1,6 +1,215 @@
 {
-  "defaultIssue": "101",
+  "defaultIssue": "102",
   "issues": [
+    {
+      "id": "102",
+      "version": "release-v03",
+      "gameplayRevision": 2,
+      "invalidatedTargets": [],
+      "title": "DIDIDO · 星光孵化室",
+      "english": "DIDIDO · The Star Hatchery",
+      "intro": "巨蛋裂开了，一串小星星朝穹顶飞去。小陶偶举起藤篮，接住了几颗落下来的星星。",
+      "music": "echoes",
+      "width": 1254,
+      "height": 1254,
+      "line": "./assets/optimized/fa8ad4c6595d88fe6a1e4ac6f40c5865e7df691150bdd96f408f2a83355775fd.webp",
+      "color": "./assets/optimized/dd914e565da8dbfc2adf301b5b3116a02a12a3196709596a309ebd1523253cfe.webp",
+      "cover": "./assets/optimized/63c4cc50f1e44984133345b66d7e4469924cd198c5b99736606f5659f51bff4e.webp",
+      "coverWidth": 520,
+      "coverHeight": 735,
+      "targets": [
+        {
+          "id": "t04-croissant",
+          "label": "牛角面包",
+          "image": "./assets/optimized/f590345e9b610311b5c9fea524416984d032c1ccc1ff5d48d4a1d0ced089aacd.png",
+          "bounds": [
+            618.1898445123545,
+            1101,
+            707.1720257091547,
+            1170
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Croissant"
+            },
+            "ja": {
+              "label": "クロワッサン"
+            }
+          }
+        },
+        {
+          "id": "t06-shuttlecock",
+          "label": "羽毛球",
+          "image": "./assets/optimized/91e0bc50e610bbdb76b146fb90c0c948cbfb24aee795317d8a84e51ffe8e4be4.png",
+          "bounds": [
+            845,
+            359.3198272150318,
+            917,
+            460
+          ],
+          "clue": "把目光移到画面上方偏右，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Shuttlecock"
+            },
+            "ja": {
+              "label": "シャトルコック"
+            }
+          }
+        },
+        {
+          "id": "t03-hermit-crab",
+          "label": "寄居蟹",
+          "image": "./assets/optimized/b172020ef7020598995bc3c9c3717cae10be776e69655a12a7e338db46d4baf6.png",
+          "bounds": [
+            240.11111111111117,
+            184.16803204292586,
+            371.25,
+            334
+          ],
+          "clue": "把目光移到画面上方偏左，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Hermit crab"
+            },
+            "ja": {
+              "label": "ヤドカリ"
+            }
+          }
+        },
+        {
+          "id": "t05-curled-fox",
+          "label": "熟睡的狐狸",
+          "image": "./assets/optimized/81daa0db92c7b57ad9835562dd3d2941119efc918d44e491e7b47d08b701f32f.png",
+          "bounds": [
+            512,
+            577.75,
+            579.75,
+            652.1703610310374
+          ],
+          "clue": "把目光移到画面中部，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Sleeping fox"
+            },
+            "ja": {
+              "label": "眠るキツネ"
+            }
+          }
+        },
+        {
+          "id": "t09-harmonica",
+          "label": "口琴",
+          "image": "./assets/optimized/11e3ac05f8848177272583cb6da3270574ec7307f5ffecd9c739500aa5881830.png",
+          "bounds": [
+            1156,
+            823,
+            1219,
+            847.2601295887259
+          ],
+          "clue": "把目光移到画面中部偏右，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Harmonica"
+            },
+            "ja": {
+              "label": "ハーモニカ"
+            }
+          }
+        },
+        {
+          "id": "t08-stag-beetle",
+          "label": "锹形虫",
+          "image": "./assets/optimized/3fa522d3ca8b9a6561c2d94e639057f286e65e2551790cd66476fb873212e792.png",
+          "bounds": [
+            9,
+            647,
+            112,
+            780
+          ],
+          "clue": "把目光移到画面中部偏左，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Stag beetle"
+            },
+            "ja": {
+              "label": "クワガタムシ"
+            }
+          }
+        },
+        {
+          "id": "t02-ballet-slipper",
+          "label": "芭蕾舞鞋",
+          "image": "./assets/optimized/37cac6e9b2abe0a5af50ed48633c22200c2257649fb79804fa493e072e8dddd2.png",
+          "bounds": [
+            969.4447854461537,
+            1020.8693343533646,
+            1136.75,
+            1074.75
+          ],
+          "clue": "把目光移到画面下方偏右，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Ballet slipper"
+            },
+            "ja": {
+              "label": "バレエシューズ"
+            }
+          }
+        },
+        {
+          "id": "t01-tipi",
+          "label": "帐篷",
+          "image": "./assets/optimized/f2544b18b4ae46b72b4308028ba236d3462f331d6364df23c586458aea94b8ff.png",
+          "bounds": [
+            579.25,
+            923.75,
+            644.75,
+            1005.7611466644828
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Tent"
+            },
+            "ja": {
+              "label": "テント"
+            }
+          }
+        },
+        {
+          "id": "t07-platypus",
+          "label": "鸭嘴兽",
+          "image": "./assets/optimized/b98f6c7f10fa7c341d8f9a2a5e58b2ae30610911e8b5ee7f35a03c5c42ac581b.png",
+          "bounds": [
+            407.5,
+            1034,
+            635,
+            1106
+          ],
+          "clue": "把目光移到画面下方，试着转动脑海里的形状。",
+          "translations": {
+            "en": {
+              "label": "Platypus"
+            },
+            "ja": {
+              "label": "カモノハシ"
+            }
+          }
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "DIDIDO · The Star Hatchery",
+          "intro": "A giant egg cracks open and a trail of tiny stars spirals up toward the dome. A little clay golem catches a few in a wicker basket."
+        },
+        "ja": {
+          "title": "DIDIDO · 星のふ化室",
+          "intro": "大きな卵が割れ、小さな星たちが連なってドームの天井へと舞い上がります。小さな土人形がかごを掲げ、こぼれ落ちた星をいくつか受け止めました。"
+        }
+      }
+    },
     {
       "id": "101",
       "version": "release-v02",
